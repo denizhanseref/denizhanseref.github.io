@@ -93,7 +93,7 @@
 
 <div class="header">
     <h1>FrameFind — Privacy Policy</h1>
-    <p>Last updated: February 20, 2026</p>
+    <p>Last updated: February 23, 2026</p>
 </div>
 
 <div class="content">
@@ -118,17 +118,18 @@
     <p>FrameFind contains no advertising SDKs, no analytics trackers, and no third-party tracking of any kind.</p>
 
     <h2>Third-Party Services</h2>
-    <p>To identify content from your screenshots, FrameFind sends image data to the following third-party services:</p>
+    <p>To identify content from your screenshots, FrameFind sends image data through a secure server-side proxy to the following third-party services. All API keys are stored server-side and are never included in the app binary.</p>
     <ul>
+        <li><strong>Supabase</strong> — for secure server-side processing, temporary image storage, and API proxying. Images are uploaded temporarily to enable visual search and are deleted immediately after processing. Subject to <a href="https://supabase.com/privacy" target="_blank">Supabase's Privacy Policy</a>.</li>
         <li><strong>OpenAI API</strong> — for AI-powered image and text analysis. Subject to <a href="https://openai.com/policies/privacy-policy" target="_blank">OpenAI's Privacy Policy</a>.</li>
         <li><strong>SearchAPI</strong> — for visual search to identify scenes. Subject to <a href="https://www.searchapi.io/privacy" target="_blank">SearchAPI's Privacy Policy</a>.</li>
-        <li><strong>imgbb</strong> — for temporary image hosting to enable visual search. Images are uploaded to generate a URL for processing. Subject to <a href="https://imgbb.com/privacy" target="_blank">imgbb's Privacy Policy</a>.</li>
         <li><strong>trace.moe</strong> — for anime scene identification. Subject to <a href="https://trace.moe/" target="_blank">trace.moe's terms</a>.</li>
         <li><strong>TMDB (The Movie Database)</strong> — for retrieving movie and show metadata and poster images. No user data is sent to TMDB; only title-based queries are made. Subject to <a href="https://www.themoviedb.org/privacy-policy" target="_blank">TMDB's Privacy Policy</a>.</li>
+        <li><strong>OMDb API</strong> — for retrieving movie and TV show ratings. No user data is sent to OMDb; only title-based queries are made. Subject to <a href="https://www.omdbapi.com/legal.htm" target="_blank">OMDb's terms</a>.</li>
     </ul>
 
     <h2>Data Retention</h2>
-    <p>FrameFind does not maintain any servers or databases that store user data. All image processing occurs in real-time through the third-party APIs listed above. Once the identification result is returned to your device, no copy of your image remains on our end.</p>
+    <p>FrameFind uses Supabase for temporary image storage during the scan process. Images are uploaded to a private storage bucket, used for processing, and automatically deleted once the scan is complete. No images are retained after processing. All other data processing occurs in real-time through the third-party APIs listed above.</p>
     <p>Third-party services may retain data temporarily per their own retention policies. We encourage you to review their privacy policies linked above.</p>
 
     <h2>Data Security</h2>
